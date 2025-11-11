@@ -1,0 +1,11 @@
+[tool.uv.sources]
+lab1-ml = { workspace = true }
+[project]
+name = "lab2-ml"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+"lab1-ml"
+]
